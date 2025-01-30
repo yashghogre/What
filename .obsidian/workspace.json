@@ -1,0 +1,295 @@
+{
+  "main": {
+    "id": "13eb26bfcb6516b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "20b5e60c7d2e2815",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84fb58943303f349",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Recommendation System.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Recommendation System"
+            }
+          },
+          {
+            "id": "2910c0ff755f494e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data Transmission between Processes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data Transmission between Processes"
+            }
+          },
+          {
+            "id": "564b58110ae19bdd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Shared Objects (.so) or Dynamic Link Library (.dll).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shared Objects (.so) or Dynamic Link Library (.dll)"
+            }
+          },
+          {
+            "id": "3a2adfbfdee45030",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Whisper.cpp.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Whisper.cpp"
+            }
+          },
+          {
+            "id": "809297959d50439b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LLM To Use.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LLM To Use"
+            }
+          },
+          {
+            "id": "ea1dce817017effa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NixOS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NixOS"
+            }
+          },
+          {
+            "id": "2cacd7d1b40f0f18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Plans.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plans"
+            }
+          },
+          {
+            "id": "56593269232e077a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1 To Study.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1 To Study"
+            }
+          },
+          {
+            "id": "12248dfe826071ed",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "58fda5f63fd027d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "43df43f623cc2564",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4d93ab2f3b274243",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "428485ee790ee38a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "235ac66258d5f350",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bf2efac3579e10fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5a56edb5964e514",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "311f346bfd9a606d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Recommendation System.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Recommendation System"
+            }
+          },
+          {
+            "id": "7ecd797981937a23",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Recommendation System.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Recommendation System"
+            }
+          },
+          {
+            "id": "b8d018ea3c8ca7fc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "19174cbb61691042",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Recommendation System.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Recommendation System"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "2cacd7d1b40f0f18",
+  "lastOpenFiles": [
+    "1 To Study.md",
+    "Plans.md",
+    "Hyprland.md",
+    "NixOS.md",
+    "LLM To Use.md",
+    "LLMs/Mistral.md",
+    "LLMs/Llama 3.2 1B.md",
+    "LLMs/Deepseek r1 1.5B.md",
+    "LLMs",
+    "Shared Objects (.so) or Dynamic Link Library (.dll).md",
+    "Shell Script.md",
+    "Whisper.cpp.md",
+    "LLMs/llama.cpp.md",
+    "Data Transmission between Processes.md",
+    "Research Papers",
+    "Untitled/Untitled.md",
+    "Recommendation System.md",
+    "Welcome.md"
+  ]
+}
