@@ -4,133 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "20b5e60c7d2e2815",
+        "id": "c7050abfbe9a95c0",
         "type": "tabs",
         "children": [
           {
-            "id": "84fb58943303f349",
+            "id": "53d92e8e462f561c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Recommendation System.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Recommendation System"
-            }
-          },
-          {
-            "id": "2910c0ff755f494e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data Transmission between Processes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Data Transmission between Processes"
-            }
-          },
-          {
-            "id": "564b58110ae19bdd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Shared Objects (.so) or Dynamic Link Library (.dll).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Shared Objects (.so) or Dynamic Link Library (.dll)"
-            }
-          },
-          {
-            "id": "3a2adfbfdee45030",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Whisper.cpp.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Whisper.cpp"
-            }
-          },
-          {
-            "id": "809297959d50439b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "LLM To Use.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LLM To Use"
-            }
-          },
-          {
-            "id": "ea1dce817017effa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NixOS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NixOS"
-            }
-          },
-          {
-            "id": "2cacd7d1b40f0f18",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Plans.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Plans"
-            }
-          },
-          {
-            "id": "56593269232e077a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1 To Study.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1 To Study"
-            }
-          },
-          {
-            "id": "12248dfe826071ed",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -149,7 +36,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabetical",
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -263,6 +151,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -271,25 +160,42 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "2cacd7d1b40f0f18",
+  "active": "53d92e8e462f561c",
   "lastOpenFiles": [
-    "1 To Study.md",
+    "Research_Papers/BERT.md",
+    "Research_Papers/Attention is all you need.md",
+    "Research_Papers",
     "Plans.md",
-    "Hyprland.md",
-    "NixOS.md",
-    "LLM To Use.md",
-    "LLMs/Mistral.md",
-    "LLMs/Llama 3.2 1B.md",
-    "LLMs/Deepseek r1 1.5B.md",
-    "LLMs",
-    "Shared Objects (.so) or Dynamic Link Library (.dll).md",
-    "Shell Script.md",
-    "Whisper.cpp.md",
-    "LLMs/llama.cpp.md",
+    "plans.md",
+    "Plans.md~",
+    "NixOS(OS)/Hyprland/Hyprland.md",
+    "NixOS(OS)/Hyprland",
+    "NixOS(OS)/Hyprland.md",
+    "NixOS(OS)",
+    "AI/Recommendation System.md",
     "Data Transmission between Processes.md",
-    "Research Papers",
-    "Untitled/Untitled.md",
+    "Low-Level/Data Transmission between Processes.md",
+    "Low-Level/Shared Objects (.so) or Dynamic Link Library (.dll).md",
+    "Low-Level",
+    "Hyprland.md",
+    "Research Papers/Untitled.md",
+    "AI",
+    "1_To_Study.md",
+    "1_Blog_Ideas.md",
+    "1 To Study.md",
+    "1 Blog Ideas.md",
+    "AI/LLMs/llama.cpp.md",
+    "AI/LLMs/Mistral.md",
+    "AI/LLMs/Llama 3.2 1B.md",
+    "AI/LLMs/Deepseek r1 1.5B.md",
+    "Research Papers/Attention is all you need.md",
+    "Research Papers/BERT.md",
+    "Whisper.cpp.md",
+    "Shell Script.md",
+    "Shared Objects (.so) or Dynamic Link Library (.dll).md",
     "Recommendation System.md",
-    "Welcome.md"
+    "Research Papers",
+    "AI/LLMs",
+    "Research Papers"
   ]
 }
