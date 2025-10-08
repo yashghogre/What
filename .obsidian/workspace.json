@@ -160,8 +160,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "53d92e8e462f561c",
+  "active": "4d93ab2f3b274243",
   "lastOpenFiles": [
+    "README.md~",
+    "README.md",
     "Research_Papers/BERT.md",
     "Research_Papers/Attention is all you need.md",
     "Research_Papers",
@@ -192,8 +194,6 @@
     "Research Papers/BERT.md",
     "Whisper.cpp.md",
     "Shell Script.md",
-    "Shared Objects (.so) or Dynamic Link Library (.dll).md",
-    "Recommendation System.md",
     "Research Papers",
     "AI/LLMs",
     "Research Papers"
