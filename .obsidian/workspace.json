@@ -11,10 +11,14 @@
             "id": "53d92e8e462f561c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Python/General.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "General"
             }
           }
         ]
@@ -160,15 +164,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "4d93ab2f3b274243",
+  "active": "53d92e8e462f561c",
   "lastOpenFiles": [
+    "Python/Typing.md",
+    "Python/General.md",
+    "Untitled.md",
+    "plans.md",
+    "AI/AI Agent Memory.md",
+    "Python",
     "README.md~",
     "README.md",
     "Research_Papers/BERT.md",
     "Research_Papers/Attention is all you need.md",
     "Research_Papers",
     "Plans.md",
-    "plans.md",
     "Plans.md~",
     "NixOS(OS)/Hyprland/Hyprland.md",
     "NixOS(OS)/Hyprland",
@@ -191,11 +200,7 @@
     "AI/LLMs/Llama 3.2 1B.md",
     "AI/LLMs/Deepseek r1 1.5B.md",
     "Research Papers/Attention is all you need.md",
-    "Research Papers/BERT.md",
-    "Whisper.cpp.md",
-    "Shell Script.md",
     "Research Papers",
-    "AI/LLMs",
-    "Research Papers"
+    "AI/LLMs"
   ]
 }
