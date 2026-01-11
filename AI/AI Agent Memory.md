@@ -68,3 +68,7 @@ It implements a dual-approach strategy for optimal information access.
 3. In complement to this, we calculate the dense embedding vector the query and match it against all the triplets' embedding vectors and use the memories that pass a configurable threshold.
 
 Memory Retrieval makes use of both these methods to ensure proper retrieval for both entity based queries and broad queries.
+
+#### Diagrams
+
+![[Pasted image 20251018173534.png]]

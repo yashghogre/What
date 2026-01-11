@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "53d92e8e462f561c",
+            "id": "2b754bfeefd4f16e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI/AI Agent Memory.md",
+                "file": "DevOps/Linux/disk pressure and inode exhaustion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI Agent Memory"
+              "title": "disk pressure and inode exhaustion"
             }
           }
         ]
@@ -164,13 +164,30 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "53d92e8e462f561c",
+  "active": "2b754bfeefd4f16e",
   "lastOpenFiles": [
-    "AI/llama-cpp.md",
+    "DevOps/Roadmap.md",
+    "DevOps/Linux/disk pressure and inode exhaustion.md",
+    "DevOps/Linux/Untitled",
+    "DevOps/Linux/mount pionts, fstab awareness.md",
+    "DevOps/Linux/app logs vs system logs.md",
+    "DevOps/Linux/journalctl deep usage.md",
+    "DevOps/Linux/service failures and restart loops.md",
+    "DevOps/Linux/units, targets, dependencies.md",
+    "DevOps/Linux/Filetypes, inodes, hard links vs symlinks.md",
+    "DevOps/Linux/Users, group, permission, umask.md",
+    "DevOps/Linux/Process lifecycle (fork, exec, signal).md",
+    "DevOps/Linux/File System Hierarchy.md",
     "AI/AI Agent Memory.md",
+    "DevOps/Linux",
+    "DevOps/Kubernetes.md",
+    "Pasted image 20251102013447.png",
+    "DevOps/Docker.md",
+    "DevOps",
+    "Pasted image 20251018173534.png",
+    "AI/llama-cpp.md",
     "Python/General.md",
     "Python/Typing.md",
-    "Untitled.md",
     "plans.md",
     "Python",
     "README.md~",
@@ -186,21 +203,6 @@
     "NixOS(OS)",
     "AI/Recommendation System.md",
     "Data Transmission between Processes.md",
-    "Low-Level/Data Transmission between Processes.md",
-    "Low-Level/Shared Objects (.so) or Dynamic Link Library (.dll).md",
-    "Low-Level",
-    "Hyprland.md",
-    "Research Papers/Untitled.md",
-    "AI",
-    "1_To_Study.md",
-    "1_Blog_Ideas.md",
-    "1 To Study.md",
-    "1 Blog Ideas.md",
-    "AI/LLMs/llama.cpp.md",
-    "AI/LLMs/Mistral.md",
-    "AI/LLMs/Llama 3.2 1B.md",
-    "AI/LLMs/Deepseek r1 1.5B.md",
-    "Research Papers",
-    "AI/LLMs"
+    "Low-Level"
   ]
 }
